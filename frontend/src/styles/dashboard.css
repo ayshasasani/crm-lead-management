@@ -1,0 +1,22 @@
+.dashboard-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.metric-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.metric-card p {
+  color: #64748b;
+  margin: 0 0 8px;
+}
+
+.metric-card strong {
+  color: #0f172a;
+  font-size: 28px;
+}
